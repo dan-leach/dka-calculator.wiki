@@ -5,11 +5,11 @@ See also:
 - [API changelog](https://github.com/dan-leach/dka-calculator-api/wiki/Changelog)
 - [Contributors](https://github.com/dan-leach/dka-calculator/wiki/Contributors) to the project.
 
-## [v2.3] - TBC
+## [v2.3] - 2025-03-28 00:30
 
 ### Added
 
-- Added clientside validation for DKA diagnostic criteria
+- Added client-side validation for DKA diagnostic criteria
 
 ## [v2.2] - 2025-03-11 16:15
 
