@@ -42,6 +42,6 @@ See also:
 ### Added
 - Signpost to online disclaimer
 
-## [v1.0]
+## [v1.0] - 2020-04-21
 
 - Initial version
