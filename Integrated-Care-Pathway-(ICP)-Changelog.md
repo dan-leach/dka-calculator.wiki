@@ -6,7 +6,7 @@ See also:
 - [API changelog](https://github.com/dan-leach/dka-calculator-api/wiki/Changelog)
 - [BSPED DKA guidelines page](https://www.bsped.org.uk/clinical-resources/bsped-dka-guidelines/)
 
-## [v1.5] - TBC
+## [v1.5] - 2025-06-19
 
 ### Added
 
