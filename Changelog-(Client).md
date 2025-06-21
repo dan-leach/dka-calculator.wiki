@@ -1,4 +1,4 @@
-All notable changes to the BSPED Paediatric DKA Calculator codebase will be documented in this file.
+All notable changes to the BSPED Paediatric DKA Calculator client codebase will be documented in this file.
 
 See also:
 
