@@ -6,6 +6,12 @@ See also:
 - [API changelog](https://github.com/dan-leach/dka-calculator-api/wiki/Changelog)
 - [BSPED DKA guidelines page](https://www.bsped.org.uk/clinical-resources/bsped-dka-guidelines/)
 
+## [v1.6] - 2025-10-29
+
+### Changed
+
+- Flow chart 9: fixed incorrect mannitol dose - with thanks to Rebecca Hewitson (Cwm Taf Morgannwg UHB)
+
 ## [v1.5] - 2025-06-19
 
 ### Added
