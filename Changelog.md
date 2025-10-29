@@ -6,6 +6,13 @@ See also:
 - [ICP changelog](https://github.com/dan-leach/dka-calculator/wiki/Integrated-Care-Pathway-(ICP)-Changelog)
 - [Contributors](https://github.com/dan-leach/dka-calculator/wiki/Contributors) to the project.
 
+## [v2.5] - 2025-10-29 13:40
+
+### Changed
+
+- Updated ICP generation images to ICPv1.6
+- Changed ICP version link to point to new ICP changelog
+
 ## [v2.4] - 2025-06-19 14:30
 
 ### Changed
