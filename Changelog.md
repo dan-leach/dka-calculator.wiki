@@ -11,7 +11,6 @@ See also:
 ### Changed
 
 - Updated ICP generation images to ICPv1.6
-- Changed ICP version link to point to new ICP changelog
 
 ## [v2.4] - 2025-06-19 14:30
 
