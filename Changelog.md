@@ -7,6 +7,7 @@ See also:
 - [Contributors](https://github.com/dan-leach/dka-calculator/wiki/Contributors) to the project.
 
 ## [v2.7] - 2025-12-21 14:15
+https://github.com/dan-leach/dka-calculator/pull/9
 
 ### Changed
 
