@@ -6,7 +6,7 @@ The BSPED Paediatric DKA Calculator is registered as a medical device with the M
 
 All patient identifiable data is processed on the client device. Only anonymised data is transmitted to the server. Exception: postcode is transmitted (encrypted) to the server and used to derive the Index of Multiple Deprivation (IMD) decile, then immediately deleted and is not stored. See the [privacy policy](https://dka-calculator.co.uk/privacy-policy).
 
-Units may request the data held by the DKA Calculator for their patients. A log of data releases is kept: [view log](https://github.com/users/dan-leach/projects/1).
+Units may request the data held by the DKA Calculator for their patients, [read more here](https://github.com/dan-leach/dka-calculator/wiki/DKA-Calculator-Data-Release).
 
 ## Client application
 
