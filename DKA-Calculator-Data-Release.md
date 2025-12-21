@@ -1,3 +1,56 @@
 For the purpose of audit, units may request the data held by the DKA Calculator by emailing admin@dka-calculator.co.uk from an nhs.net or nhs.uk email. Requests for data for other purposes, or for regional or national level data, will require more detailed justification and will be approved at the discretion of the BSPED clinical or executive committee who may require supporting documentation such as ethics approval.
 
 A log of data releases are kept: [view the log](https://github.com/users/dan-leach/projects/1).
+
+Each data release will be provided to an nhs.net or nhs.uk email address only and will include a link to a secure password-protected download.
+
+# Data fields
+Not all data fields will be relevant for your project. For clarity you may prefer to delete the columns which are not useful to you.
+For boolean (true/false) values, 1 = true, 0 = false.
+
+1. episodeType - indicates if the episode was for a real patient or for testing/training purposes as indicated by the user
+2. auditID - the six-character unique episode ID printed at the top of each page of the generated care pathway
+3. retrospectivePatientHash - if the patientHash was generated retrospectively for audit purposes, this field will show the datetime this occurred. Otherwise will read 'null'
+4. retrospectiveEpisode - if the episode was generated retrospectively for audit purposes, this field will show the datetime this occurred. Otherwise will read 'null'
+5. appVersion - the application version used to generate the initial care pathway (includes the client version (website), API version (server logic), and ICP version (care pathway))
+6. patientHash - if an NHS number is provided then a unique patient hash is generated to allow deduplication of records. The patient hash is not released for security reasons and will appear instead as 'redacted'. If no patient hash was generated (no NHS number provided) then the field will show 'NULL'
+7. legalAgreement - records that the user agreed to the legal disclaimer.
+8. region - the network region of the treating centre
+9. centre - the treating centre
+10. clientDatetime - the datetime indicated by the user's browser at the time of submitting the initial care pathway generation request
+11. serverDatetime - the datetime indicated by the server at the time of submitting the initial care pathway request
+12. clientUseragent - a designator indicating the type of browser used to access the web application
+13. clientIP - the IP address origin of the care pathway request
+14. calculations - the output of the DKA Calculator logic
+15. protocolStartDatetime - the start datetime for the DKA care pathway indicated by the user
+16. patientAge - the patient age in decimal years as derived from the patient date of birth (which is not stored)
+17. patientSex - the patient sex
+18. pH - the blood pH at presentation
+19. bicarbonate - the blood pH at presentation (optional)
+19. glucose - the blood glucose at presentation (optional)
+20. ketones - the blood ketones at presentation (optional)
+21. weightLimitOverride - if the weight safety limit (+/- 2SD above or below the mean for age) was overridden by the user
+22. use2SD - if, after initially overriding the weight safety limit, the function to automatically reduce the weight to 2SD above the mean for age was used
+23. shockPresent - if the patient was clinically shocked at presentation
+24. insulinRate - the starting insulin rate selected by the user
+25. preExistingDiabetes - if the patient was known to have diabetes prior to this presentation (see also auditPreExistingDiabetes)
+26. insulinDeliveryMethod - (if preExistingDiabetes = true) if the patient was using pen or pump insulin
+27. ethnicGroup - the ethnic group of the patient [see more](https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021#ethnic-groups-in-england-and-wales) 
+28. ethnicSubgroup - the ethnic subgroup of the patient (see more via link for ethnicGroup)
+29. preventableFactors - a list of preventable factors felt to be relevant to the presentation at the time of generating the care pathway (see also auditPreventableFactors)
+30. imdDecile - an IMD (Index of Multiple Deprivation) decile for the patient's postcode if this was provided (optional)
+
+## Audit data fields
+If retrospective audit data has not been submitted, these fields will just show 'NULL'. If multiple retrospective audit submissions were made, only the most recent one for a given episode is provided.
+
+31. auditTableID - the row ID of the audit data in the database
+32. auditProtocolEndDatetime - the datetime that the patient came off the DKA protocol
+33. auditPreExistingDiabetes - if the patient was known to have diabetes prior to this presentation
+34. auditPreventableFactors - a list of preventable factors felt to be relevant to the presentation at the time of submitting audit data
+35. auditCerebralOedemaConcern - if there were any concerns about cerebral oedema during this episode of DKA
+36. auditCerebralOedemaImaging - if there were signs of cerebral oedema on imaging (options: true, false, n/a (imaging not performed))
+37. auditCerebralOedemaTreatment - what treatment was given for cerebral oedema
+38. auditClientUseragent - a designator indicating the type of browser used to access the web application at the time of providing audit data
+39. auditClientIP - the IP address origin of the audit data submission
+40. auditAppVersion - the application version used to submit the audit data (includes the client version (website), API version (server logic), and ICP version (care pathway))
+41. auditServerDatetime - the datetime the server received the audit data
