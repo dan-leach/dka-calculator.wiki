@@ -6,6 +6,12 @@ See also:
 - [ICP changelog](https://github.com/dan-leach/dka-calculator/wiki/Integrated-Care-Pathway-(ICP)-Changelog)
 - [Contributors](https://github.com/dan-leach/dka-calculator/wiki/Contributors) to the project.
 
+## [v2.7] - 2025-12-21 14:15
+
+### Changed
+
+- Fixed an issue with v2.6 where retrospective audit start page layout is too wide on mobile
+
 ## [v2.6] - 2025-12-21 13:30
 
 ### Added
