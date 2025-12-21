@@ -6,6 +6,14 @@ See also:
 - [ICP changelog](https://github.com/dan-leach/dka-calculator/wiki/Integrated-Care-Pathway-(ICP)-Changelog)
 - [Contributors](https://github.com/dan-leach/dka-calculator/wiki/Contributors) to the project.
 
+## [v2.6] - 2025-12-21 13:30
+
+### Added
+
+- Workflow to enable retrospective episodes to be added for audit purposes
+- Workflow to enable patient hash to be added retrospectively for audit purposes
+- QR codes added to care pathway (v1.7)
+
 ## [v2.5] - 2025-10-29 13:40
 
 ### Changed
