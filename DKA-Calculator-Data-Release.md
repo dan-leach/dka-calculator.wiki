@@ -1,0 +1,3 @@
+For the purpose of audit, units may request the data held by the DKA Calculator by emailing admin@dka-calculator.co.uk from an nhs.net or nhs.uk email. Requests for data for other purposes, or for regional or national level data, will require more detailed justification and will be approved at the discretion of the BSPED clinical or executive committee who may require supporting documentation such as ethics approval.
+
+A log of data releases are kept: [view the log](https://github.com/users/dan-leach/projects/1).
