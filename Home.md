@@ -6,6 +6,8 @@ The BSPED Paediatric DKA Calculator is registered as a medical device with the M
 
 All patient identifiable data is processed on the client device. Only anonymised data is transmitted to the server. Exception: postcode is transmitted (encrypted) to the server and used to derive the Index of Multiple Deprivation (IMD) decile, then immediately deleted and is not stored. See the [privacy policy](https://dka-calculator.co.uk/privacy-policy).
 
+Units may request the data held by the DKA Calculator for their patients. A log of data releases is kept: https://github.com/users/dan-leach/projects/1
+
 ## Client application
 
 The client is a single page application served from `https://dka-calculator.co.uk`. It is designed using the Vue 3 JavaScript framework (Composition API). The client application is found in the repository under `src/`. The dependencies are listed in `package.json`. On deployment the application is minified using a build step to improve performance at runtime.
