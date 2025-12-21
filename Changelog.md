@@ -31,6 +31,7 @@ https://github.com/dan-leach/dka-calculator/pull/7
 
 ## [v2.4] - 2025-06-19 14:30
 https://github.com/dan-leach/dka-calculator/pull/6
+
 https://github.com/dan-leach/dka-calculator/pull/5
 
 ### Changed
