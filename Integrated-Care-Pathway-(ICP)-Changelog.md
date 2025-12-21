@@ -6,6 +6,12 @@ See also:
 - [API changelog](https://github.com/dan-leach/dka-calculator-api/wiki/Changelog)
 - [BSPED DKA guidelines page](https://www.bsped.org.uk/clinical-resources/bsped-dka-guidelines/)
 
+## [v1.7] - 2025-12-21
+
+### Changed
+
+- Flow chart 10: Added QR code directing user to audit page, updated audit instructions
+
 ## [v1.6] - 2025-10-29
 
 ### Changed
