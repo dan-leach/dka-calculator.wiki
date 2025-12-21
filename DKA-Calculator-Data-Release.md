@@ -13,7 +13,7 @@ For boolean (true/false) values, 1 = true, 0 = false.
 3. retrospectivePatientHash - if the patientHash was generated retrospectively for audit purposes, this field will show the datetime this occurred. Otherwise will read 'null'
 4. retrospectiveEpisode - if the episode was generated retrospectively for audit purposes, this field will show the datetime this occurred. Otherwise will read 'null'
 5. appVersion - the application version used to generate the initial care pathway (includes the client version (website), API version (server logic), and ICP version (care pathway))
-6. patientHash - if an NHS number is provided then a unique patient hash is generated to allow deduplication of records. The patient hash is not released for security reasons and will appear instead as 'redacted'. If no patient hash was generated (no NHS number provided) then the field will show 'NULL'
+6. patientHash - if an NHS number is provided then a unique patient hash is generated to allow deduplication of records. The patient hash is not released for security reasons and will appear instead as a patient number. Records with the same patient number relate to the same patient. When deduplicating records it is recommended that episodes more than 24 hours apart are presumed to be separate episodes and not deduplicated. If no patient hash was generated (no NHS number provided) then the field will show 'NULL'
 7. legalAgreement - records that the user agreed to the legal disclaimer.
 8. region - the network region of the treating centre
 9. centre - the treating centre
