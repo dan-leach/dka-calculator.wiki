@@ -27,30 +27,30 @@ For boolean (true/false) values, 1 = true, 0 = false.
 17. patientSex - the patient sex
 18. pH - the blood pH at presentation
 19. bicarbonate - the blood pH at presentation (optional)
-19. glucose - the blood glucose at presentation (optional)
-20. ketones - the blood ketones at presentation (optional)
-21. weightLimitOverride - if the weight safety limit (+/- 2SD above or below the mean for age) was overridden by the user
-22. use2SD - if, after initially overriding the weight safety limit, the function to automatically reduce the weight to 2SD above the mean for age was used
-23. shockPresent - if the patient was clinically shocked at presentation
-24. insulinRate - the starting insulin rate selected by the user
-25. preExistingDiabetes - if the patient was known to have diabetes prior to this presentation (see also auditPreExistingDiabetes)
-26. insulinDeliveryMethod - (if preExistingDiabetes = true) if the patient was using pen or pump insulin
-27. ethnicGroup - the ethnic group of the patient [see more](https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021#ethnic-groups-in-england-and-wales) 
-28. ethnicSubgroup - the ethnic subgroup of the patient (see more via link for ethnicGroup)
-29. preventableFactors - a list of preventable factors felt to be relevant to the presentation at the time of generating the care pathway (see also auditPreventableFactors)
-30. imdDecile - an IMD (Index of Multiple Deprivation) decile for the patient's postcode if this was provided (optional)
+20. glucose - the blood glucose at presentation (optional)
+21. ketones - the blood ketones at presentation (optional)
+22. weightLimitOverride - if the weight safety limit (+/- 2SD above or below the mean for age) was overridden by the user
+23. use2SD - if, after initially overriding the weight safety limit, the function to automatically reduce the weight to 2SD above the mean for age was used
+24. shockPresent - if the patient was clinically shocked at presentation
+25. insulinRate - the starting insulin rate selected by the user
+26. preExistingDiabetes - if the patient was known to have diabetes prior to this presentation (see also auditPreExistingDiabetes)
+27. insulinDeliveryMethod - (if preExistingDiabetes = true) if the patient was using pen or pump insulin
+28. ethnicGroup - the ethnic group of the patient [see more](https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/ethnicity/bulletins/ethnicgroupenglandandwales/census2021#ethnic-groups-in-england-and-wales) 
+29. ethnicSubgroup - the ethnic subgroup of the patient (see more via link for ethnicGroup)
+30. preventableFactors - a list of preventable factors felt to be relevant to the presentation at the time of generating the care pathway (see also auditPreventableFactors)
+31. imdDecile - an IMD (Index of Multiple Deprivation) decile for the patient's postcode if this was provided (optional)
 
 ## Audit data fields
 If retrospective audit data has not been submitted, these fields will just show 'NULL'. If multiple retrospective audit submissions were made, only the most recent one for a given episode is provided.
 
-31. auditTableID - the row ID of the audit data in the database
-32. auditProtocolEndDatetime - the datetime that the patient came off the DKA protocol
-33. auditPreExistingDiabetes - if the patient was known to have diabetes prior to this presentation
-34. auditPreventableFactors - a list of preventable factors felt to be relevant to the presentation at the time of submitting audit data
-35. auditCerebralOedemaConcern - if there were any concerns about cerebral oedema during this episode of DKA
-36. auditCerebralOedemaImaging - if there were signs of cerebral oedema on imaging (options: true, false, n/a (imaging not performed))
-37. auditCerebralOedemaTreatment - what treatment was given for cerebral oedema
-38. auditClientUseragent - a designator indicating the type of browser used to access the web application at the time of providing audit data
-39. auditClientIP - the IP address origin of the audit data submission
-40. auditAppVersion - the application version used to submit the audit data (includes the client version (website), API version (server logic), and ICP version (care pathway))
-41. auditServerDatetime - the datetime the server received the audit data
+32. auditTableID - the row ID of the audit data in the database
+33. auditProtocolEndDatetime - the datetime that the patient came off the DKA protocol
+34. auditPreExistingDiabetes - if the patient was known to have diabetes prior to this presentation
+35. auditPreventableFactors - a list of preventable factors felt to be relevant to the presentation at the time of submitting audit data
+36. auditCerebralOedemaConcern - if there were any concerns about cerebral oedema during this episode of DKA
+37. auditCerebralOedemaImaging - if there were signs of cerebral oedema on imaging (options: true, false, n/a (imaging not performed))
+38. auditCerebralOedemaTreatment - what treatment was given for cerebral oedema
+39. auditClientUseragent - a designator indicating the type of browser used to access the web application at the time of providing audit data
+40. auditClientIP - the IP address origin of the audit data submission
+41. auditAppVersion - the application version used to submit the audit data (includes the client version (website), API version (server logic), and ICP version (care pathway))
+42. auditServerDatetime - the datetime the server received the audit data
