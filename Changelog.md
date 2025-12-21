@@ -14,6 +14,7 @@ https://github.com/dan-leach/dka-calculator/pull/9
 - Fixed an issue with v2.6 where retrospective audit start page layout is too wide on mobile
 
 ## [v2.6] - 2025-12-21 13:30
+https://github.com/dan-leach/dka-calculator/pull/8
 
 ### Added
 
@@ -22,12 +23,15 @@ https://github.com/dan-leach/dka-calculator/pull/9
 - QR codes added to care pathway (v1.7)
 
 ## [v2.5] - 2025-10-29 13:40
+https://github.com/dan-leach/dka-calculator/pull/7
 
 ### Changed
 
 - Updated ICP generation images to ICPv1.6
 
 ## [v2.4] - 2025-06-19 14:30
+https://github.com/dan-leach/dka-calculator/pull/6
+https://github.com/dan-leach/dka-calculator/pull/5
 
 ### Changed
 
@@ -35,6 +39,7 @@ https://github.com/dan-leach/dka-calculator/pull/9
 - Changed ICP version link to point to new ICP changelog
 
 ## [v2.3] - 2025-03-28 00:30
+https://github.com/dan-leach/dka-calculator/pull/4
 
 ### Added
 
