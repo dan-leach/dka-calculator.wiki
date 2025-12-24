@@ -4,6 +4,17 @@ A log of data releases are kept: [view the log](https://github.com/users/dan-lea
 
 Each data release will be provided to an nhs.net or nhs.uk email address only and will include a link to a secure password-protected download.
 
+# Streamlined data release
+By default data will be provided in a streamlined format, excluding fields that are unlikely to be of use to most requestors. Streamlined data releases will also combine duplicate records.
+
+# Optimising the audit data for your patient cohort
+1. For patients who already have retrospective audit data submitted (will have a value in the auditProtocolEndDatetime and other audit columns) --> no action required (unless you think the data is incorrect and needs updating)
+2. For patients who have not had retrospective audit data submitted but have been deduplicated (will have a patientNumber) --> review the patient notes and submit data via https://dka-calculator.co.uk/audit
+3. For patients who have not been deduplicated (patientNumber will be 'NULL') add a patientHash by completing the audit steps until the 'Patient hash added' alert is shown (this should be done for all epsiodes to allow deduplication). Continue to complete the full audit process for one of the episodes for each patient.
+4. You should check your local coding records for episodes of DKA. For any episodes identified that are not in the DKA Calculator data, create a retrospective episode by responding 'No' to 'Do you have an audit ID?' on the audit start page or visit https://dka-calculator.co.uk/create-retrospective-episode
+
+Once you believe your data is optimised, please request a further data release to confirm.
+
 # Data fields
 Not all data fields will be relevant for your project. For clarity you may prefer to delete the columns which are not useful to you.
 For boolean (true/false) values, 1 = true, 0 = false.
