@@ -6,6 +6,19 @@ See also:
 - [ICP changelog](https://github.com/dan-leach/dka-calculator/wiki/Integrated-Care-Pathway-(ICP)-Changelog)
 - [Contributors](https://github.com/dan-leach/dka-calculator/wiki/Contributors) to the project.
 
+## [v2.8] - tbc
+https://github.com/dan-leach/dka-calculator/pull/15
+
+### Added
+- Added ethnic group, ethnic subgroup, IMD decile to retrospective audit fields to allow these data to be updated retrospectively as they are important for analysis and may be incorrectly added by the initial user
+- Embedded audit data gathered prospectively in a QR code as base64 object (auditID, patientDOB, patientNHS, protocolStartdate, region, centre, postcode, preExistingDiabetes, preventableFactors, ethnicGroup, ethnicSubgroup) which will prefill relevant fields in the retrospective audit form significantly speeding the process when accessed via the QR code
+- Auto-setting of development mode from window.location
+- Added user alert once retrospective hash added to let users stop onward progression through retrospective audit workflow if already done for that patient
+- Added auditRoute parameter to allow monitoring of how users interact with the retrospective audit workflow
+
+### Fixed
+- Corrected bug preventing development alerts from showing since underDevelopment config flag moved
+
 ## [v2.7] - 2025-12-21 14:15
 https://github.com/dan-leach/dka-calculator/pull/9
 
