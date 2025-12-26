@@ -5,7 +5,9 @@ A log of data releases are kept: [view the log](https://github.com/users/dan-lea
 Each data release will be provided to an nhs.net or nhs.uk email address only and will include a link to a secure password-protected download.
 
 # Streamlined data release
-By default data will be provided in a streamlined format, excluding fields that are unlikely to be of use to most requestors. Streamlined data releases will also combine duplicate records.
+By default data will be provided in a streamlined format, excluding episodes designated as for testing/training, and removing fields that are unlikely to be of use to most requestors such as digital/technical audit data. Streamlined data releases will combine duplicate records where more than one exists for the same patient within 24 hours. If a episode has associated retrospective audit data where this conflicts with prospective data, the retrospective data will be used.
+
+A complete data release can also be provided if requested, but is likely to be less useful for clinical audit cases.
 
 # Optimising the audit data for your patient cohort
 1. For patients who already have retrospective audit data submitted (will have a value in the auditProtocolEndDatetime and other audit columns) --> no action required (unless you think the data is incorrect and needs updating)
