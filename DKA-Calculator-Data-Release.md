@@ -10,8 +10,20 @@ By default data will be provided in a streamlined format, excluding episodes des
 A complete data release can also be provided if requested, but is likely to be less useful for clinical audit cases.
 
 # Optimising the audit data for your patient cohort
-1. For patients who already have retrospective audit data submitted (will have a value in the auditProtocolEndDatetime and other audit columns) --> no action required (unless you think the data is incorrect and needs updating)
-2. For patients who have not had retrospective audit data submitted but have been deduplicated (will have a patientNumber) --> review the patient notes and submit data via https://dka-calculator.co.uk/audit
+Once you have your audit data you should consider optimising this data and then requesting a further data release. Use the dataGrade column to guide this process as per the points below.
+
+## Data grade A
+Data grade A episodes were created with an NHS number (or subsequently updated) creating a unique patientHash that allows deduplication of records relating to the same patient episode (same patient within 24 hours).
+Data grade A episodes have had retrospective audit data provided.
+No further optimisation is required, unless you need to alter any of the retrospective audit data.
+
+## Data grade B
+Data grade B episodes (as for data grade A) were created with an NHS number (or subsequently updated) creating a unique patientHash that allows deduplication of records relating to the same patient episode (same patient within 24 hours).
+However, data grade B episodes have not had retrospective audit data submitted. You should retrieve the patient notes and submit retrospective audit data (using the QR code on page 10 of the care pathway for episodes after 26th December 2025 to prefill many values and speed up this process). If multiple auditIDs are listed in the deduplicatedAuditIDs column, any of these can be used to submit data - you only need to do this for once, not for every deduplicated record.
+
+## Data grade C
+Data grade C episodes were created without an NHS number and therefore cannot be deduplicated (multiple grade C records may related to the same patient episode). 
+
 3. For patients who have not been deduplicated (patientNumber will be 'NULL') add a patientHash by completing the audit steps until the 'Patient hash added' alert is shown (this should be done for all epsiodes to allow deduplication). Continue to complete the full audit process for one of the episodes for each patient.
 4. You should check your local coding records for episodes of DKA. For any episodes identified that are not in the DKA Calculator data, create a retrospective episode by responding 'No' to 'Do you have an audit ID?' on the audit start page or visit https://dka-calculator.co.uk/create-retrospective-episode
 
