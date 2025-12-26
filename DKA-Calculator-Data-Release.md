@@ -15,11 +15,14 @@ Once you have your audit data you should consider optimising this data and then 
 ## Data grade A
 Data grade A episodes were created with an NHS number (or subsequently updated) creating a unique patientHash that allows deduplication of records relating to the same patient episode (same patient within 24 hours).
 Data grade A episodes have had retrospective audit data provided.
+
 No further optimisation is required, unless you need to alter any of the retrospective audit data.
 
 ## Data grade B
 Data grade B episodes (as for data grade A) were created with an NHS number (or subsequently updated) creating a unique patientHash that allows deduplication of records relating to the same patient episode (same patient within 24 hours).
-However, data grade B episodes have not had retrospective audit data submitted. You should retrieve the patient notes and submit retrospective audit data (using the QR code on page 10 of the care pathway for episodes after 26th December 2025 to prefill many values and speed up this process, or alternatively via https://dka-calculator.co.uk/audit). If multiple auditIDs are listed in the deduplicatedAuditIDs column, any of these can be used to submit data - you only need to do this for once, not for every deduplicated record.
+However, data grade B episodes have not had retrospective audit data submitted.
+
+You should retrieve the patient notes and submit retrospective audit data (using the QR code on page 10 of the care pathway for episodes after 26th December 2025 to prefill many values and speed up this process, or alternatively via https://dka-calculator.co.uk/audit). If multiple auditIDs are listed in the deduplicatedAuditIDs column, any of these can be used to submit data - you only need to do this for once, not for every deduplicated record.
 
 ## Data grade C
 Data grade C episodes were created without an NHS number and therefore cannot be deduplicated (multiple grade C records may related to the same patient episode). 
