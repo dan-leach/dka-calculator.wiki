@@ -12,7 +12,7 @@ https://github.com/dan-leach/dka-calculator/pull/16
 ### Fixed
 - Fixed error when trying to encode b64 string for QR code with non-latin1 character in hospital name
 
-Many thanks to 
+Many thanks to Dr Felicity Taylor from Evelina London for raising the issue.
 
 ## [v2.8] - 2025-12-26 14:15
 https://github.com/dan-leach/dka-calculator/pull/15
