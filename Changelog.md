@@ -6,6 +6,14 @@ See also:
 - [ICP changelog](https://github.com/dan-leach/dka-calculator/wiki/Integrated-Care-Pathway-(ICP)-Changelog)
 - [Contributors](https://github.com/dan-leach/dka-calculator/wiki/Contributors) to the project.
 
+## [v2.9] - 2026-01-20 19:50
+https://github.com/dan-leach/dka-calculator/pull/16
+
+### Fixed
+- Fixed error when trying to encode b64 string for QR code with non-latin1 character in hospital name
+
+Many thanks to 
+
 ## [v2.8] - 2025-12-26 14:15
 https://github.com/dan-leach/dka-calculator/pull/15
 
